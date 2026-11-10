@@ -39,3 +39,5 @@
 - [x] Rich Results Test sur /en/menu (2026-11-10) : 3 éléments valides (Local businesses, Organisation, Review snippets) ; Schema.org validator : Menu 0 erreur, 0 avertissement
 - [ ] Sentry via /monitoring : non vérifié (nécessite une erreur de test côté client)
 - [x] Review snippets (traité 2026-11-10, quick 261110-rating-home-only) : décision du propriétaire, décision révisée (quick 261110-rating-remove-all) : le `aggregateRating` est retiré PARTOUT (4 accueils compris), `SHOW_AGGREGATE_RATING = false`, pour supprimer tout risque de sanction Google (note auto-balisée « self-serving » et agrégat d'un tiers : note Google, avis affichés TripAdvisor). Badge, chiffres et avis visibles inchangés. À revérifier au Rich Results Test après déploiement : plus aucune page (accueil, /en/menu…) ne doit montrer « Review snippets »
+
+- [x] Poussé et déployé le 2026-11-10 (master e1c7f31) : aggregateRating retiré partout ; Rich Results Test sur /en : 2 éléments valides (Local businesses, Organisation), « Review snippets » disparu
