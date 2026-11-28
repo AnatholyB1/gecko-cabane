@@ -1,7 +1,6 @@
 "use client";
 
 import "./globals.css";
-import * as Sentry from "@sentry/nextjs";
 import { useEffect } from "react";
 
 // Global error boundary — catches errors in the root layout itself
@@ -14,7 +13,9 @@ export default function GlobalError({
   reset: () => void;
 }) {
   useEffect(() => {
-    Sentry.captureException(error);
+    import('@sentry/nextjs')
+      .then((Sentry) => Sentry.captureException(error))
+      .catch(() => {});
   }, [error]);
 
   return (
