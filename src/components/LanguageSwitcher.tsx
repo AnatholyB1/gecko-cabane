@@ -37,6 +37,7 @@ export default function LanguageSwitcher() {
           </span>
         ) : (
           <Link
+            prefetch={false}
             key={target.locale}
             href={target.href}
             hrefLang={target.locale}

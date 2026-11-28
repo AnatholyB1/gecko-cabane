@@ -154,8 +154,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <div className="relative z-10 text-center px-6 max-w-4xl mx-auto">
             {/* Gecko décoratif au-dessus du titre */}
             <div className="flex justify-center mb-2" aria-hidden="true">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/gecko-mark-sm.png" alt="" width={136} height={216} className="gc-botanical" style={{ height: '72px', width: 'auto', opacity: 0.75 }} />
+              <Image src="/gecko-mark-sm.png" alt="" width={45} height={72} sizes="45px" quality={75} className="gc-botanical" style={{ height: '72px', width: 'auto', opacity: 0.75 }} />
             </div>
             <GcDivider />
             <p className="font-cinzel-decorative font-bold text-gc-gold tracking-[0.05em] leading-tight mt-5 mb-5"
@@ -756,8 +755,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
           <div className="grid md:grid-cols-4 gap-10 mb-12">
             <div>
               <div className="flex items-center gap-3 mb-1">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/gecko-mark-sm.png" alt="" aria-hidden="true" width={136} height={216} loading="lazy" style={{ height: '36px', width: 'auto', opacity: 0.7 }} />
+                <Image src="/gecko-mark-sm.png" alt="" aria-hidden="true" width={23} height={36} sizes="23px" quality={75} style={{ height: '36px', width: 'auto', opacity: 0.7 }} />
                 <p className="font-cinzel-decorative font-bold text-gc-gold text-lg tracking-[0.1em]">
                   GECKO CABANE
                 </p>
